@@ -12,7 +12,9 @@ I recently finished building my first ever desktop. It is a powerful machine, wi
 To achieve this, I would need about 72 to 96 inches (6 to 8 feet) of space along that wall. The TV is 38 inches wide, my monitor is 24 inches wide, and I have miscellaneous peripherals and knickknacks (router, keyboard, speakers, Arduino, game console, etc) that I would like to have on it. The desk I use in my office is 60 inches wide, and given that I only tend to use 80% of it, 48 inches is mathematically and personally the ideal workspace. I decided to simply double this to provide space for the TV. I made sure that I would have enough clearance to open the basement door when I came to this decision. The wall is 136 inches wide and the basement door needs 32 inches of clearance to open and close properly, leaving me with 104 inches of space to use. This gives 8 inches of tolerance, which should account for any errors in measurement and still make large moving objects into and out of the basement safe.
 
 Depth of the surface proved to be another challenge. The distance from the wall to the molding along my back door is 41.75 inches, with the molding strip in the corner reducing that space by about 2 inches. See the image below This left me with a depth of 39 inches at best since some molding on the floor eliminates some space as well. Not being able to find a table that matched the width requirement above while also not exceeding this depth limit ultimately drove me to consider simply purchasing a piece of table top material and placing it on a supporting structure.
-![LivingRoom_PostPCBuild](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/6c60446a-4c82-4dec-930c-d114621c875d)
+
+![LivingRoom_BackdoorAndCorner](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/d113072f-381d-4e54-8ae7-7148a02c5639)
+
 
 In terms of height, I decided to use the height of the desk I use in my office, which is 29inches, which is comfortable for me. The choice was somewhat arbitrary beyond this.
 
