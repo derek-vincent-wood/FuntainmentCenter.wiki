@@ -26,9 +26,11 @@ I proceeded to type up a list of components in a note to myself (I maintain a Di
 
 * PC (V): Quantity: 1 
 
+I also tallied up the sums of horizontal and vertical pieces in both my list and the SketchUp model. This was to make sure that I did not miss any pieces
+
 * Horizontal pieces:
-** By list: 11
-** By model: 11
+* By list: 11
+* By model: 11
 
 * Vertical pieces:
 * By list: 9
@@ -37,3 +39,5 @@ I proceeded to type up a list of components in a note to myself (I maintain a Di
 * Total: 
 * By list: 
 * By mode: 20
+
+## 4x4s: A counting problem
