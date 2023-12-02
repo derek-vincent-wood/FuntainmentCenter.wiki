@@ -59,6 +59,9 @@ Lastly, I provide shear support along the back of the table, and to provide an a
 
 And that finished the design plans! I moved the PC model under the right side of the table, and finished my design. My intention is to hold the table together with either screws using pocket holes, or bolts using brackets, but as of writing, I am currently undecided
 
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/5ee458aa-6300-45d8-bd7e-05bae9eedd93)
+
+
 ## Addendum: Measure twice, cut once
 
 Immediately after I saved my work, I realized that with the shelf being as low as it was, that I was actually tighter on space above my computer than I realized. While working on the above sections, I had a phone cable plugged into a USB port on top of the desktop. At it's peak, the cable was two inches above the desktop. I decided to raise the shelf by an additional inch.
