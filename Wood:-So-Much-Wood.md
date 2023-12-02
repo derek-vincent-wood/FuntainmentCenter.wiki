@@ -27,8 +27,8 @@ I proceeded to type up a list of components in a note to myself (I maintain a Di
 * PC (V): Quantity: 1 
 
 * Horizontal pieces:
-* By list: 11
-* By model: 11
+** By list: 11
+** By model: 11
 
 * Vertical pieces:
 * By list: 9
