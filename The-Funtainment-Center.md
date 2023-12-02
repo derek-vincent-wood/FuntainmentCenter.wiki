@@ -21,10 +21,28 @@ In terms of height, I decided to use the height of the desk I use in my office, 
 With the above space considerations in mind, I went about planning the design of the table. I knew that I wanted to use a countertop material with a thickness of 1 inch to support the load I would be placing it, so I decided to plan the structure first, and then I could choose a material based on the design and cost. At this point, I tried sketching out some ideas on paper, but I have never been particularly good at drawing. SketchUp is a wonderful Computer Aided Design (CAD) software, and its web version is free, so I began teaching myself how to use it.
 
 For the sake of simplicity, cost, and maximum confidence about supporting the weight of the tabletop, I decided to use 4x4s for the table legs. While in hindsight this may have been excessive, they are solid and provide extra space if I want to mount a surge protector or wire clips on them. 4x4s are 3.5 inches long by 3.5 inches wide, so I made a model of them that was 28 inches tall.
+
 ![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/df22a7df-2d45-450e-b704-ce729b160028)
 
 I then began designing my table top. I assumed that I would be making it 36 inches deep at first and designed it with that assumption in mind, but a coworker informed me that he had some 26 inch deep sections of pine board that he was looking to give away (see "The Top" section), so I resigned my table top based on that.
 
 ![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/2fe6979e-8999-453d-ac77-104e20578e18)
 
-I then placed the tabletop on top of six of the 28 inch 4x4s. Four of the legs were at the corners, and six were the front and back midpoints of the tabletop.
+I then placed the tabletop on top of six of the 28 inch 4x4s. Four of the legs were at the corners, and six were the front and back midpoints of the tabletop. I also added some dimension markers to provide helpful guides as I began adding additional components
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/24c665f0-7c94-4167-b96a-64e82ed0881b)
+
+Given the layout of my living room, I knew that I would want to be able to fit my desktop under the table, and that I would also want a shelf below the TV side of the tabletop. My desktop is 18.5 inches tall, 8.5 inches wide, and 17 inches long. I decided to make a component representing this. To ensure that I would have the appropriate amount of airflow around the computer and be able to comfortably access the power button and USB ports on top of it, I treated its dimensions as 20 inches tall, 10 inches wide, and 20 inches long. While possibly a little excessive in terms of tolerance, I wanted a guarantee that I could fit it under the table safely and still be able to access it.
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/8f2c1199-16ab-40d0-8e17-7f68d343b99a)
+
+For the shelf, I decided that I would plan on using a 0.5 inch thick piece of wood for it (likely plywood or some other type of project board). Thus with a desktop height of 20 inches, a tabletop of 1 inch, and a shelf of 0.5 inches, I have 7.5 inches of shelf space. To give the desktop additional space, I decided to let the gap between the top of the shelf and bottom of the tabletop be 7 inches. To provide horizontal supports for the shelf, I created a 19 inch 4x4 component and placed two of them between the rightmost vertical legs of the table. More dimension markers were also added as guides.
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/a6985d2a-65dc-4fab-b18d-d726d9036722)
+
+The shelf offered the greatest challenge of any particular component. Unlike the other pieces which are all just rectangular prisms, the shelf is a rectangle with four squares removed from it at each of the corners. The inside the shelf needed to be 19 inches wide by 42.75 inches long, with the cutouts for the table legs being 3.5 inches each. At its longest, the shelf would be 26 inches wide by 49.75 inches long. I made these shapes using the rectangle tool, added dimensions, deleted the squares for the legs, and pulled the shape up by 0.5 inches
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/e3f81c81-4435-476c-aa38-14473ed456f8)
+
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/4e80e6b0-07d2-4701-94ff-3e76f0e8191e)
