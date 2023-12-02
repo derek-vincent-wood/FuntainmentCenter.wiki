@@ -16,7 +16,7 @@ Depth of the surface proved to be another challenge. The distance from the wall 
 
 In terms of height, I decided to use the height of the desk I use in my office, which is 29inches, which is comfortable for me. The choice was somewhat arbitrary beyond this.
 
-## Measure first, material after
+## Design: Measure first, material after
 
 With the above space considerations in mind, I went about planning the design of the table. I knew that I wanted to use a countertop material with a thickness of 1 inch to support the load I would be placing it, so I decided to plan the structure first, and then I could choose a material based on the design and cost. At this point, I tried sketching out some ideas on paper, but I have never been particularly good at drawing. SketchUp is a wonderful Computer Aided Design (CAD) software, and its web version is free, so I began teaching myself how to use it.
 
@@ -46,3 +46,20 @@ The shelf offered the greatest challenge of any particular component. Unlike the
 
 
 ![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/4e80e6b0-07d2-4701-94ff-3e76f0e8191e)
+
+I then put the shelf on the horizontal supports and added dimension markers to confirm my design
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/3bfd2df4-2854-4c63-b5d1-1f794db4b840)
+
+Lastly, I provide shear support along the back of the table, and to provide an additional place to anchor the shelf to, I added two 42.75" inch horizontal 4x4s along the back of the table. I likely could have used 2x4s, but I like the flush appearance of the 4x4s, the prospect of space for wire clips, and the lack of concerns about centering narrower components.
+
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/e2daca2e-6061-486e-9342-eeee473c58cc)
+
+And that finished the design plans! I moved the PC model under the right side of the table, and finished my design. My intention is to hold the table together with either screws using pocket holes, or bolts using brackets, but as of writing, I am currently undecided
+
+## Addendum: Measure twice, cut once
+
+Immediately after I saved my work, I realized that with the shelf being as low as it was, that I was actually tighter on space above my computer than I realized. While working on the above sections, I had a phone cable plugged into a USB port on top of the desktop. At it's peak, the cable was two inches above the desktop. I decided to raise the shelf by an additional inch.
+
+During this redesign phase, I also implemented a second shelf. As of the time of writing, I am currently debating if this is worth it. It looks nice, but will incur additional costs
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/dd4783a4-0911-46df-96a0-7d28a60983e5)
