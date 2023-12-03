@@ -68,3 +68,9 @@ Immediately after I saved my work, I realized that with the shelf being as low a
 
 During this redesign phase, I also implemented a second shelf. As of the time of writing, I am currently debating if this is worth it. It looks nice, but will incur additional costs
 ![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/dd4783a4-0911-46df-96a0-7d28a60983e5)
+
+## A Joining of Pocket Holes and Pain: Another Addendum
+After coming up with the above, I found myself engaged in another conversation about how to best join the pieces of 4x4s. After hours of conversations regarding the use of dowels, pocket holes, brackets, and lag bolts, I realized that trying to use 4x4s for the horizontal pieces was too difficult. I instead revised the design to use 2x4s for horizontal support. This required a redesign of my shelf, but it should hopefully reduce the complexity of the project by allowing me to use pocket holes for joining the horizontal and vertical pieces together
+![image](https://github.com/derek-vincent-wood/FuntainmentCenter/assets/84251104/fbe221a4-794b-43fa-b034-ed9ae8a25b96)
+
+
